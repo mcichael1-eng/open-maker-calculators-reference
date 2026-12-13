@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "license": "MIT",
+  "source_almanac": "https://drookoda.com/codes/",
+  "record_count": 18,
+  "codes": [
+    {
+      "slug": "dometic-fridge-error-2",
+      "brand": "Dometic",
+      "system": "Refrigeration",
+      "code": "ERROR 2",
+      "severity": "Safe to Sleep — Fix Tomorrow",
+      "summary": "Lost signal from interior cabinet thermistor clip; unit falls back to backup cooling cycle until sensor connection is inspected.",
+      "field_guide_url": "https://drookoda.com/codes/dometic-fridge-error-2/"
+    },
+    {
+      "slug": "dometic-fridge-error-10",
+      "brand": "Dometic",
+      "system": "Refrigeration",
+      "code": "ERROR 10",
+      "severity": "15-Min Flashlight Fix",
+      "summary": "Door ajar alarm triggered after 2+ minutes; latch door firmly top and bottom and inspect magnetic reed switch alignment.",
+      "field_guide_url": "https://drookoda.com/codes/dometic-fridge-error-10/"
+    },
+    {
+      "slug": "dometic-fridge-error-12",
+      "brand": "Dometic",
+      "system": "Refrigeration",
+      "code": "ERROR 12",
+      "severity": "15-Min Flashlight Fix",
+      "summary": "Propane ignition lockout after verifying zero gas/ammonia odor; check LP tank valve, gas pressure, and igniter electrode gap.",
+      "field_guide_url": "https://drookoda.com/codes/dometic-fridge-error-12/"
+    },
+    {
+      "slug": "dometic-fridge-error-13",
+      "brand": "Dometic",
+      "system": "Refrigeration",
+      "code": "ERROR 13",
+      "severity": "Safe to Sleep — Fix Tomorrow",
+      "summary": "Defrost drain heater or secondary thermistor fault depending on model (e.g., NDA1402); inspect lower vent wiring harness.",
+      "field_guide_url": "https://drookoda.com/codes/dometic-fridge-error-13/"
+    },
+    {
+      "slug": "dometic-fridge-error-33",
+      "brand": "Dometic",
+      "system": "Refrigeration",
+      "code": "ERROR 33",
+      "severity": "15-Min Flashlight Fix",
+      "summary": "12V rear condenser cooling fan over-current trip; clear leaves or debris blocking fan blades behind exterior vent.",
+      "field_guide_url": "https://drookoda.com/codes/dometic-fridge-error-33/"
+    },
+    {
+      "slug": "dometic-fridge-error-50",
+      "brand": "Dometic",
+      "system": "Refrigeration",
+      "code": "ERROR 50",
+      "severity": "15-Min Flashlight Fix",
+      "summary": "Gas supply or flame-sense interruption after ruling out leaks; purge air from LP line by briefly lighting stovetop burner.",
+      "field_guide_url": "https://drookoda.com/codes/dometic-fridge-error-50/"
+    },
+    {
+      "slug": "dometic-fridge-error-51",
+      "brand": "Dometic",
+      "system": "Refrigeration",
+      "code": "ERROR 51",
+      "severity": "Safe to Sleep — Fix Tomorrow",
+      "summary": "120V AC heating element failure or open AC shore-power fuse; verify outlet voltage at rear fridge receptacle.",
+      "field_guide_url": "https://drookoda.com/codes/dometic-fridge-error-51/"
+    },
+    {
+      "slug": "norcold-error-code-3",
+      "brand": "Norcold",
+      "system": "Refrigeration",
+      "code": "CODE 3 / 3 BLINKS",
+      "severity": "15-Min Flashlight Fix",
+      "summary": "Gas ignition failure after verifying no gas/ammonia smell; inspect LP supply, burner tube soot, and spark electrode.",
+      "field_guide_url": "https://drookoda.com/codes/norcold-error-code-3/"
+    },
+    {
+      "slug": "norcold-error-code-5",
+      "brand": "Norcold",
+      "system": "Refrigeration",
+      "code": "CODE 5 / 5 BLINKS",
+      "severity": "Shut Off & Call Tech Immediately",
+      "summary": "High-temperature safety limit switch tripped on boiler tube; power down fridge and have cooling unit inspected by an RV tech.",
+      "field_guide_url": "https://drookoda.com/codes/norcold-error-code-5/"
+    },
+    {
+      "slug": "norcold-error-code-6",
+      "brand": "Norcold",
+      "system": "Refrigeration",
+      "code": "CODE 6 / 6 BLINKS",
+      "severity": "15-Min Flashlight Fix",
+      "summary": "Low 12V DC battery voltage under compressor startup load on N8DC/N10DC/N15DC models; inspect battery state of charge and DC fuse block.",
+      "field_guide_url": "https://drookoda.com/codes/norcold-error-code-6/"
+    },
+    {
+      "slug": "norcold-error-code-7",
+      "brand": "Norcold",
+      "system": "Refrigeration",
+      "code": "CODE 7 / 7 BLINKS",
+      "severity": "Safe to Sleep — Fix Tomorrow",
+      "summary": "Loose or corroded cabinet temperature thermistor harness on 12V compressor models; reseat exterior control board plug.",
+      "field_guide_url": "https://drookoda.com/codes/norcold-error-code-7/"
+    },
+    {
+      "slug": "norcold-error-code-10",
+      "brand": "Norcold",
+      "system": "Refrigeration",
+      "code": "CODE 10 / 10 BLINKS",
+      "severity": "15-Min Flashlight Fix",
+      "summary": "Communication drop between interior display eyebrow and exterior main power board on Norcold Polar N7X/N8X/N10X series.",
+      "field_guide_url": "https://drookoda.com/codes/norcold-error-code-10/"
+    },
+    {
+      "slug": "norcold-no-fl-error",
+      "brand": "Norcold",
+      "system": "Refrigeration",
+      "code": "NO FL",
+      "severity": "15-Min Flashlight Fix",
+      "summary": "No flame sensed during propane ignition cycle; verify propane cylinder valve open and inspect thermocouple/burner orifice.",
+      "field_guide_url": "https://drookoda.com/codes/norcold-no-fl-error/"
+    },
+    {
+      "slug": "furrion-error-code-e2",
+      "brand": "Furrion",
+      "system": "Heating & Hot Water",
+      "code": "CODE E2",
+      "severity": "Shut Off & Call Tech",
+      "summary": "Tankless water heater ignition or flame-out fault; confirm zero gas smell, check LP regulator pressure and intake air screen.",
+      "field_guide_url": "https://drookoda.com/codes/furrion-error-code-e2/"
+    },
+    {
+      "slug": "furrion-error-code-e5",
+      "brand": "Furrion",
+      "system": "Heating & Hot Water",
+      "code": "CODE E5",
+      "severity": "15-Min Flashlight Fix",
+      "summary": "Outlet water temperature sensor or overheat cutout on Furrion tankless unit; verify steady cold-water flow rate.",
+      "field_guide_url": "https://drookoda.com/codes/furrion-error-code-e5/"
+    },
+    {
+      "slug": "furrion-thermostat-error-code-e3",
+      "brand": "Furrion",
+      "system": "HVAC",
+      "code": "CODE E3",
+      "severity": "Safe to Sleep — Fix Tomorrow",
+      "summary": "Wall thermostat ambient temperature sensor open or shorted; power-cycle 12V HVAC breaker and check thermostat backplate pins.",
+      "field_guide_url": "https://drookoda.com/codes/furrion-thermostat-error-code-e3/"
+    },
+    {
+      "slug": "ge-profile-rv-ac-f1-error",
+      "brand": "GE Profile",
+      "system": "HVAC",
+      "code": "CODE F1",
+      "severity": "15-Min Flashlight Fix",
+      "summary": "Indoor evaporator coil freeze or room thermistor alert; clean intake return filter and verify unobstructed ceiling plenum.",
+      "field_guide_url": "https://drookoda.com/codes/ge-profile-rv-ac-f1-error/"
+    },
+    {
+      "slug": "ems-surge-pe2-open-ground",
+      "brand": "Progressive Industries / EMS",
+      "system": "Electrical",
+      "code": "PE2 / E2",
+      "severity": "Do Not Plug In — Pedestal Fault",
+      "summary": "Open ground detected at campground power pedestal; disconnect shore cord immediately and alert park maintenance.",
+      "field_guide_url": "https://drookoda.com/codes/ems-surge-pe2-open-ground/"
+    }
+  ]
+}
