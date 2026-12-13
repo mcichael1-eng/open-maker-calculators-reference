@@ -1,0 +1,192 @@
+{
+  "schema_version": "1.0.0",
+  "standard": "Craft Yarn Council (CYC)",
+  "license": "MIT",
+  "live_converter": "https://softskein.com/tools/us-to-uk-converter/",
+  "live_yardage_calculator": "https://softskein.com/tools/yarn-yardage-calculator/",
+  "notes": "Always convert crochet notation in a single regex/token pass! Sequential string replacement causes double-conversion bugs (e.g., US sc -> UK dc -> UK tr).",
+  "us_to_uk_map": [
+    {
+      "us_abbr": "sl st",
+      "us_name": "slip stitch",
+      "uk_abbr": "sl st",
+      "uk_name": "slip stitch",
+      "yarn_overs": 0
+    },
+    {
+      "us_abbr": "ch",
+      "us_name": "chain",
+      "uk_abbr": "ch",
+      "uk_name": "chain",
+      "yarn_overs": 0
+    },
+    {
+      "us_abbr": "sc",
+      "us_name": "single crochet",
+      "uk_abbr": "dc",
+      "uk_name": "double crochet",
+      "yarn_overs": 0
+    },
+    {
+      "us_abbr": "hdc",
+      "us_name": "half double crochet",
+      "uk_abbr": "htr",
+      "uk_name": "half treble crochet",
+      "yarn_overs": 1
+    },
+    {
+      "us_abbr": "dc",
+      "us_name": "double crochet",
+      "uk_abbr": "tr",
+      "uk_name": "treble crochet",
+      "yarn_overs": 1
+    },
+    {
+      "us_abbr": "tr",
+      "us_name": "treble crochet",
+      "uk_abbr": "dtr",
+      "uk_name": "double treble crochet",
+      "yarn_overs": 2
+    },
+    {
+      "us_abbr": "dtr",
+      "us_name": "double treble crochet",
+      "uk_abbr": "ttr",
+      "uk_name": "triple treble crochet",
+      "yarn_overs": 3
+    },
+    {
+      "us_abbr": "sc2tog",
+      "us_name": "single crochet 2 together",
+      "uk_abbr": "dc2tog",
+      "uk_name": "double crochet 2 together",
+      "yarn_overs": 0
+    },
+    {
+      "us_abbr": "dc2tog",
+      "us_name": "double crochet 2 together",
+      "uk_abbr": "tr2tog",
+      "uk_name": "treble crochet 2 together",
+      "yarn_overs": 1
+    },
+    {
+      "us_abbr": "fpdc",
+      "us_name": "front post double crochet",
+      "uk_abbr": "fptr",
+      "uk_name": "front post treble crochet",
+      "yarn_overs": 1
+    },
+    {
+      "us_abbr": "bpdc",
+      "us_name": "back post double crochet",
+      "uk_abbr": "bptr",
+      "uk_name": "back post treble crochet",
+      "yarn_overs": 1
+    },
+    {
+      "us_abbr": "sk",
+      "us_name": "skip",
+      "uk_abbr": "miss",
+      "uk_name": "miss",
+      "yarn_overs": 0
+    }
+  ],
+  "cyc_yarn_weights": [
+    {
+      "cyc": 0,
+      "name": "Lace",
+      "hook_mm_range": [
+        1.5,
+        2.25
+      ],
+      "gauge_4in_sc": [
+        32,
+        42
+      ]
+    },
+    {
+      "cyc": 1,
+      "name": "Super Fine / Fingering",
+      "hook_mm_range": [
+        2.25,
+        3.5
+      ],
+      "gauge_4in_sc": [
+        21,
+        32
+      ]
+    },
+    {
+      "cyc": 2,
+      "name": "Fine / Sport",
+      "hook_mm_range": [
+        3.5,
+        4.5
+      ],
+      "gauge_4in_sc": [
+        16,
+        20
+      ]
+    },
+    {
+      "cyc": 3,
+      "name": "Light / DK",
+      "hook_mm_range": [
+        4.5,
+        5.5
+      ],
+      "gauge_4in_sc": [
+        12,
+        17
+      ]
+    },
+    {
+      "cyc": 4,
+      "name": "Medium / Worsted",
+      "hook_mm_range": [
+        5.5,
+        6.5
+      ],
+      "gauge_4in_sc": [
+        11,
+        14
+      ]
+    },
+    {
+      "cyc": 5,
+      "name": "Bulky / Chunky",
+      "hook_mm_range": [
+        6.5,
+        9
+      ],
+      "gauge_4in_sc": [
+        8,
+        11
+      ]
+    },
+    {
+      "cyc": 6,
+      "name": "Super Bulky",
+      "hook_mm_range": [
+        9,
+        15
+      ],
+      "gauge_4in_sc": [
+        7,
+        9
+      ]
+    },
+    {
+      "cyc": 7,
+      "name": "Jumbo",
+      "hook_mm_range": [
+        15,
+        25
+      ],
+      "gauge_4in_sc": [
+        4,
+        6
+      ]
+    }
+  ]
+}
